@@ -1,6 +1,6 @@
-Welcome to the Group-9 2021 wiki!
+Welcome to the E-shopping wiki!
 # Introduction
-
+This is our agile project, our group is 9
 
 # Stakeholder register
 
