@@ -94,7 +94,9 @@ Table 1: Resource needs for our project
 
 # Group Meeting Report
 [Iteration1 Meeting Report](https://github.com/luttous/Group-9--2021/blob/master/Group%20Meeting%20Report%20Iteration1.docx)
+
 [Iteration2 Meeting Report](https://github.com/luttous/Group-9--2021/blob/master/Group%20Meeting%20Report%20Iteration%202.docx)
+
 [Iteration3 Meeting Report](https://github.com/luttous/Group-9--2021/blob/master/Group%20Meeting%20Report%20Iteration3.docx)
 # Cantt Chart
 ![image _1_.png](https://i.loli.net/2021/10/14/JVcYNToMpZjhrCa.png)
