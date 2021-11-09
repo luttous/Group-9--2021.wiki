@@ -93,6 +93,8 @@ Table 1: Resource needs for our project
 ![屏幕截图 2021-09-28 150110.png](https://i.loli.net/2021/09/28/RdTuX7DjrxL3NS4.png)
 
 # Group Meeting Report
+
+[Group meeting report  1](https://github.com/luttous/Group-9--2021/blob/master/Group%20Meeting%20Report%20template%20iteration%201%20.docx)
 ![微信图片编辑_20211014153706.jpg](https://i.loli.net/2021/10/14/7IWz8EOTdpewaN4.jpg)
 
 # Cantt Chart
