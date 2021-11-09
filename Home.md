@@ -8,17 +8,22 @@ This is our agile project, our group is 9
 # PERSONA
 
 ![图片2.jpg](https://i.loli.net/2021/09/26/wZ7NI59ym2BGPSb.jpg)
-***
-**QUOTATION**:Just do it .
+
 **NAME**:Wade
+
 **AGE**：26
+
 **GENDER**:Male
+
 **LOCATION**:Shareholding employees
+
 **OCCUPATION**:Network engineers
+
 **JOB TITLE**:General  network engineers
+
 **HIGHEST LEVEL OF EDUCATION**: Undergraduate
+
 **ANNUAL INCOME**:  $150,000
-***
 ***
 **GOALS AND MOTIVATIONS:**
 Improvement Web standards
@@ -35,17 +40,22 @@ Server failure can’t promptly repaired
 WEBSITES
 
 ![c995d143ad4bd113237f183559afa40f4bfb0502.jpg](https://i.loli.net/2021/09/26/2KQ6pOhUw3SYkTm.jpg)
-***
-**QUOTATION**:Just do it .
+
 **NAME**: Bridget
+
 **AGE**：25
+
 **GENDER**:  Female
+
 **LOCATION**: London
+
 **OCCUPATION**: Network Operations Officer
+
 **JOB TITLE**: Manager
+
 **HIGHEST LEVEL OF EDUCATION**:  Doctor
+
 **ANNUAL INCOME**:  $120,000
-***
 ***
 **GOALS AND MOTIVATIONS:**
 Manage company website 
@@ -60,20 +70,24 @@ Network infrastructure can't keep up with demand
 WEBSITES
 
 ![626c6de6f01cf93358cdb3ee27fc5d5c_1_.jpeg](https://i.loli.net/2021/09/26/lah7SGQCK1EuI8J.jpg)
-***
-**QUOTATION**: Just do it .
+
 **NAME**: Adrian
+
 **AGE**：33
+
 **GENDER**: Male
+
 **LOCATION**: The Federal Democratic Republic of Ethiopia
+
 **OCCUPATION**: Accounting 
+
 **JOB TITLE**: Financial manager
+
 **HIGHEST LEVEL OF EDUCATION**:Bachelor’s degree
+
 **ANNUAL INCOME**:   $105,000
 ***
-***
 **GOALS AND MOTIVATIONS:**
-
 Arrange money for the company
 Deal with company property issues
 ***
@@ -87,7 +101,7 @@ Poor performance of the company
 WEBSITE
 
 # Resource needs for our e-shopping project
-In our project, we include four main phases:planning, design and develop, testing, closure
+In our project, we include four main phases: planning, design and develop, testing, closure
 
 Table 1: Resource needs for our project  
 ![屏幕截图 2021-09-28 150110.png](https://i.loli.net/2021/09/28/RdTuX7DjrxL3NS4.png)
