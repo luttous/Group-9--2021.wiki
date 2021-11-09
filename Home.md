@@ -99,7 +99,7 @@ Table 1: Resource needs for our project
 ![image _1_.png](https://i.loli.net/2021/10/14/JVcYNToMpZjhrCa.png)
 
 
-#Risk register
+# Risk register
 |ID|**Date raised**  |**Risk description**|**Likelihood of the risk occurring**|**Impact if the risk occurs**|**Severity** (Rating based on impact & likelihood) |**Owner** (Person who will manage the risk.)       |   **Mitigating action**  (Actions to mitigate the risk e.g. reduce the likelihood.)  |**Status**  |  **Useful resources**  |
 |--|--|--|--|--|--|--|--|--|--|
 |1  |[03-06-2021]  |Medium | Lew| High| Project Sponsor| Complete a business case if not already provided and ensure purpose is well defined on Project Charter and PID.      |Open| [**https://www.stakeholdermap.com/project-templates/business-case-template.html**](https://www.stakeholdermap.com/project-templates/business-case-template.html)|
