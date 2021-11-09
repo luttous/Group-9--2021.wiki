@@ -113,4 +113,4 @@ Table 1: Resource needs for our project
 
 
 # User Acceptance Test Report
-[User Acceptance Test Report](https://github.com/luttous/Group-9--2021/blob/master/User%20Acceptance%20Tests.xlsx)
+![屏幕截图 2021-11-09 141746.png](https://i.loli.net/2021/11/09/dAGs7Yw2Rcptzaf.png)
