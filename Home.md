@@ -112,8 +112,8 @@ Table 1: Resource needs for our project
 [Iteration2 Meeting Report](https://github.com/luttous/Group-9--2021/blob/master/Group%20Meeting%20Report%20Iteration%202.docx)
 
 [Iteration3 Meeting Report](https://github.com/luttous/Group-9--2021/blob/master/Group%20Meeting%20Report%20Iteration3.docx)
-# Cantt Chart
-![image _1_.png](https://i.loli.net/2021/10/14/JVcYNToMpZjhrCa.png)
+# Gantt Chart
+[Gantt chart](https://github.com/luttous/Group-9--2021/blob/master/Agile%20Gantt%20chart.xlsx)
 
 
 # Risk register
