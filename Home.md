@@ -110,3 +110,7 @@ Table 1: Resource needs for our project
  |4| [26-10-2021] |Testing reveals a lot of defects| Low |Medium |Medium |Adrian| optimal design| open|
  |5|[26-10-2021]|Unrealistic schedules and budgets| Medium |High| High| Wade| Detailed multi source cost and schedule estimation; Design to cost; Incremental development; Software reuse; Requirements scrubbing.| open|
  |6 |[26-10-2021] |Developing the wrong user interface| Low| Low| Low| Wade| Prototyping ;Scenarios; Task analysis; User characterization(functionality, style, workload)|open|
+
+
+# User Acceptance Test Report
+[User Acceptance Test Report](https://github.com/luttous/Group-9--2021/blob/master/User%20Acceptance%20Tests.xlsx)
