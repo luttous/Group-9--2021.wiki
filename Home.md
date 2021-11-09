@@ -4,15 +4,7 @@ Welcome to the E-shopping wiki!
 
 # Stakeholder register
 
-In this table. We are group (9) had completed our stakeholder register for proposed e-commerce website.
-
-| stakeholder name | Tittle | Role | Power (H/L)|Interest (H/L)|Requirements |Communication|
-|--|--|--|--|--|--|--|--|--|
-|  Songxu Wu| Security Manager |Sponsor | H | H |Maintain product safety |Weekly via email |
-| Dezhong Peng | Senior Developer | Developer | H| H| Security certificates |
-|Tao Wang|CEO|Leader|H|H|10% revenue increase
-| Mingming Chi| Accountant | Employee |L |L| Calculate money|
-
+![屏幕截图 2021-11-09 105010.png](https://i.loli.net/2021/11/09/BUq38wkTMlPJHyA.png)
 # PERSONA
 
 ![图片2.jpg](https://i.loli.net/2021/09/26/wZ7NI59ym2BGPSb.jpg)
