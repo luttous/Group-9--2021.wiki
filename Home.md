@@ -1,7 +1,10 @@
 Welcome to the E-shopping wiki!
 # Introduction
 This is our agile project, our group is No.9
-
+* Songxu Wu
+* Dezhong Peng
+* Tao Wang
+* Mingming Chi
 # Stakeholder register
 ![屏幕截图 2021-11-15 091029.png](https://i.loli.net/2021/11/15/pMgqhSAj8WFbysO.png)
 # PERSONA
