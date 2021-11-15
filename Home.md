@@ -1,6 +1,7 @@
 Welcome to the E-shopping wiki!
 # Introduction
-This is our agile project, our group is 9
+This is our agile project, our group is No.9
+
 
 # Stakeholder register
 
