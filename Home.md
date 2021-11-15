@@ -28,14 +28,15 @@ This is our agile project, our group is No.9
 **ANNUAL INCOME**:  $150,000
 ***
 **GOALS AND MOTIVATIONS:**
+
 Improvement Web standards
+
 update Apache servers
 ***
 **CHALLENGES AND OBSTACLES:**
 Field testing is not allowed
 ***
 **Frustrations:**
-technical failure
 Server failure can’t promptly repaired
 ***
 **SOURCES OF INFORMATION**
@@ -60,11 +61,14 @@ WEBSITES
 **ANNUAL INCOME**:  $120,000
 ***
 **GOALS AND MOTIVATIONS:**
+
 Manage company website 
+
 Conduct user requirement analysis
 ***
 **CHALLENGES AND OBSTACLES:**
-New business, operation capacity can't keep up***
+New business, operation capacity can't keep up
+***
 **Frustrations:**
 Network infrastructure can't keep up with demand
 ***
@@ -90,7 +94,9 @@ WEBSITES
 **ANNUAL INCOME**:   $105,000
 ***
 **GOALS AND MOTIVATIONS:**
+
 Arrange money for the company
+
 Deal with company property issues
 ***
 **CHALLENGES AND OBSTACLES:**
