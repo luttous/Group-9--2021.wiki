@@ -100,7 +100,6 @@ Poor performance of the company
 WEBSITE
 
 # Resource needs for our e-shopping project
-In our project, we include four main phases: planning, design and develop, testing, closure
 
 ![屏幕截图 2021-11-15 092237.png](https://i.loli.net/2021/11/15/9c2FdwgnfVH4Cj7.png)
 
