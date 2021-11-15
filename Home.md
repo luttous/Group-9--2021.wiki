@@ -2,10 +2,8 @@ Welcome to the E-shopping wiki!
 # Introduction
 This is our agile project, our group is No.9
 
-
 # Stakeholder register
-
-![屏幕截图 2021-11-09 105010.png](https://i.loli.net/2021/11/09/BUq38wkTMlPJHyA.png)
+![屏幕截图 2021-11-15 091029.png](https://i.loli.net/2021/11/15/pMgqhSAj8WFbysO.png)
 # PERSONA
 
 ![图片2.jpg](https://i.loli.net/2021/09/26/wZ7NI59ym2BGPSb.jpg)
